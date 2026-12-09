@@ -60,7 +60,7 @@ export function Footer({ home = false }: { home?: boolean }) {
                 color: "#8a7ea8",
               }}
             >
-              The Engine
+              Our System
             </span>{" "}
             <a href={`${base}#system`} style={{ color: "#dad5e8", textDecoration: "none", fontSize: "15px" }}>
               How It Works
