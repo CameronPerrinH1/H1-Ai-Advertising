@@ -66,7 +66,7 @@ export function Footer({ home = false }: { home?: boolean }) {
               How It Works
             </a>{" "}
             <a href={`${base}#coordinator`} style={{ color: "#dad5e8", textDecoration: "none", fontSize: "15px" }}>
-              AI Treatment Coordinator
+              AI Community Concierge
             </a>{" "}
             <a href={`${base}#faq`} style={{ color: "#dad5e8", textDecoration: "none", fontSize: "15px" }}>
               FAQ

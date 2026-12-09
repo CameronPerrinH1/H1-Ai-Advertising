@@ -18,7 +18,7 @@ const ORGANIZATION: Node = {
   },
   image: "https://h1aiadvertising.com/og-image.jpg",
   description:
-    "Meta advertising and custom AI Treatment Coordinators that turn ad clicks into booked appointments for independent med spas.",
+    "Google and Meta advertising and custom AI Community Concierges that turn local families into booked tours for senior living communities.",
   email: "hello@h1aiconsulting.com",
   telephone: "+1-303-225-9372",
   address: {
@@ -74,9 +74,9 @@ export const HOME: Node[] = [
     "@type": "WebPage",
     "@id": "https://h1aiadvertising.com/#webpage",
     url: "https://h1aiadvertising.com/",
-    name: "The MedSpa AI Booking Engine — H1 AI Advertising",
+    name: "AI Resident Acquisition for Senior Living — H1 AI Advertising",
     description:
-      "Meta ads that turn into booked appointments. We build independent med spas a custom AI Treatment Coordinator that answers, persuades and books 24/7.",
+      "Google and Meta ads that bring local families to your community, and a custom AI Community Concierge that gives them a guided tour and books qualified tours 24/7.",
     isPartOf: {
       "@id": "https://h1aiadvertising.com/#website",
     },
@@ -92,17 +92,17 @@ export const HOME: Node[] = [
   {
     "@type": "Service",
     "@id": "https://h1aiadvertising.com/#service",
-    name: "The MedSpa AI Booking Engine",
-    serviceType: "Meta advertising and AI treatment coordinator for med spas",
+    name: "AI Resident Acquisition System",
+    serviceType: "Google and Meta advertising and AI community concierge for senior living",
     provider: {
       "@id": "https://h1aiadvertising.com/#organization",
     },
     audience: {
       "@type": "BusinessAudience",
-      audienceType: "Independent med spas",
+      audienceType: "Senior living communities",
     },
     description:
-      "Targeted Meta ad campaigns that send prospects to a custom AI Treatment Coordinator on your website, which answers questions and objections 24/7 and guides them into your existing booking system.",
+      "Targeted Google and Meta campaigns that bring local families to a custom AI Community Concierge on your website, which guides them through an immersive tour of your community and books tours in your existing CRM or calendar.",
   },
 ];
 

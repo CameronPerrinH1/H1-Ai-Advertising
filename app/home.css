@@ -1,4 +1,7 @@
 /* Home page only. */
+/* Figtree (headings) and Inter (text), self-hosted Google Fonts (OFL), latin subset, variable weight. */
+@font-face{font-family:'Inter';src:url('/assets/fonts/inter-latin-var.woff2') format('woff2');font-weight:300 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Figtree';src:url('/assets/fonts/figtree-latin-var.woff2') format('woff2');font-weight:300 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* Subset to the only words these faces draw (the signature and the mockup logo). Changing that text needs a new subset. */
 @font-face{font-family:'WindSong';src:url('/assets/fonts/windsong-500-sig.woff2') format('woff2');font-weight:500;font-display:swap}
 @font-face{font-family:'Cormorant Garamond';src:url('/assets/fonts/cormorant-garamond-600-solenne.woff2') format('woff2');font-weight:600;font-display:swap}
@@ -15,7 +18,7 @@ summary::-webkit-details-marker{display:none}
 #sk-list [role=tab]:focus-visible{outline:2px solid #5330f9;outline-offset:2px}
 .sk-n{font-family:'Sweet Sans Pro','Montserrat',Helvetica,Arial,sans-serif;font-weight:500;font-size:11.5px;letter-spacing:.16em;color:#645d78;transition:color .3s ease}
 [aria-selected=true] .sk-n{color:#5330f9}
-.sk-t{flex:1;font-family:'DM Sans','DM Sans Fallback',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:-0.005em}
+.sk-t{flex:1;font-family:'Inter',Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:-0.005em}
 .sk-a{font-size:16px;color:#5330f9;opacity:0;transform:translateX(-8px);transition:opacity .3s ease,transform .4s cubic-bezier(.16,1,.3,1)}
 [role=tab]:hover .sk-a{opacity:.4;transform:none}
 [aria-selected=true] .sk-a{opacity:1;transform:none}

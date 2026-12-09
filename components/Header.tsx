@@ -60,7 +60,7 @@ export function Header({ home = false }: { home?: boolean }) {
               padding: "14px 12px",
             }}
           >
-            The Coordinator
+            AI Concierge
           </a>{" "}
           <a
             suppressHydrationWarning

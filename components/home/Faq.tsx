@@ -47,7 +47,7 @@ export function Faq() {
             className="hb-reveal"
             style={{
               margin: "0",
-              fontFamily: "'DM Sans', 'DM Sans Fallback', Helvetica, Arial, sans-serif",
+              fontFamily: "'Figtree', Helvetica, Arial, sans-serif",
               fontWeight: "600",
               fontSize: "clamp(32px, 2.6vw + 20px, 44px)",
               lineHeight: "1.05",
@@ -57,11 +57,7 @@ export function Faq() {
             {"Questions We "}
             <span
               style={{
-                fontFamily: "'DM Serif Display', 'DM Serif Fallback', Georgia, serif",
-                fontStyle: "italic",
-                fontWeight: "400",
-                fontSize: "0.98em",
-                letterSpacing: "-0.02em",
+                fontFamily: "inherit", fontStyle: "normal", fontWeight: "inherit", letterSpacing: "inherit",
                 color: "#5330f9",
               }}
             >
@@ -110,7 +106,7 @@ export function Faq() {
                   justifyContent: "space-between",
                   gap: "24px",
                   alignItems: "center",
-                  fontFamily: "'DM Sans', 'DM Sans Fallback', Helvetica, Arial, sans-serif",
+                  fontFamily: "'Inter', Helvetica, Arial, sans-serif",
                   fontWeight: "600",
                   fontSize: "21px",
                   lineHeight: "1.3",

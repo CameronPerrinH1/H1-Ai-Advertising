@@ -4,7 +4,6 @@ import { Coordinator } from "@/components/home/Coordinator";
 import { CtaFooter } from "@/components/home/CtaFooter";
 import { Faq } from "@/components/home/Faq";
 import { FAQ } from "@/components/home/faq-data";
-import { Founder } from "@/components/home/Founder";
 import { Hero } from "@/components/home/Hero";
 import { Problem } from "@/components/home/Problem";
 import { Results } from "@/components/home/Results";
@@ -18,23 +17,25 @@ import "./motion.css";
 
 export const metadata = pageMetadata({
   path: "/",
-  title: "The MedSpa AI Booking Engine — H1 AI Advertising",
+  title: "AI Resident Acquisition for Senior Living — H1 AI Advertising",
   description:
-    "Meta ads that turn into booked appointments. We build independent med spas a custom AI Treatment Coordinator that answers, persuades and books 24/7.",
+    "Google and Meta ads that bring local families to your community, and a custom AI Community Concierge that gives them a guided tour and books qualified tours 24/7.",
 });
 
 export default function Home() {
   return (
     <>
       <JsonLd data={graph(...HOME, faqPage(FAQ))} />
-      <div className="hb-page">
+      {/* The landing page's own faces (self-hosted, OFL): Figtree for headings, Inter for text. */}
+      <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossOrigin="" />
+      <link rel="preload" href="/assets/fonts/figtree-latin-var.woff2" as="font" type="font/woff2" crossOrigin="" />
+      <div className="hb-page" style={{ fontFamily: "'Inter', Helvetica, Arial, sans-serif" }}>
         <Header home />
         <Hero />
         <Problem />
         <System />
         <Coordinator />
         <Skills />
-        <Founder />
         <Results />
         <Faq />
         <CtaFooter />
