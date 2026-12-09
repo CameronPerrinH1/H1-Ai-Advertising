@@ -10,7 +10,7 @@ import "../motion.css";
 export const metadata = pageMetadata({
   path: "/privacy",
   title: "Privacy Policy — H1 AI Advertising",
-  description: "How H1 AI Advertising collects, uses and protects information, including data handled by your AI Treatment Coordinator.",
+  description: "How H1 AI Advertising collects, uses and protects information, including data handled by your AI Community Concierge.",
 });
 
 export default function Page() {

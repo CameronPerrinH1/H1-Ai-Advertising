@@ -113,7 +113,7 @@ export const BOOK: Node[] = [
     url: "https://h1aiadvertising.com/book",
     name: "Book a Discovery Call — H1 AI Advertising",
     description:
-      "Book a 30-minute discovery call with H1 AI Advertising. We’ll review your Meta ads, website and booking flow, and show where leads drop off.",
+      "Book a 30-minute discovery call with H1 AI Advertising. We’ll review your Google and Meta ads, website and tour booking, and show where families drop off.",
     isPartOf: {
       "@id": "https://h1aiadvertising.com/#website",
     },
@@ -153,7 +153,7 @@ export const TERMS: Node[] = [
     url: "https://h1aiadvertising.com/terms",
     name: "Terms & Conditions — H1 AI Advertising",
     description:
-      "The terms and conditions for the H1 AI Advertising website and services, including fees, data protection and the AI Treatment Coordinator.",
+      "The terms and conditions for the H1 AI Advertising website and services, including fees, data protection and the AI Community Concierge.",
     isPartOf: {
       "@id": "https://h1aiadvertising.com/#website",
     },
@@ -192,7 +192,7 @@ export const PRIVACY: Node[] = [
     "@id": "https://h1aiadvertising.com/privacy#webpage",
     url: "https://h1aiadvertising.com/privacy",
     name: "Privacy Policy — H1 AI Advertising",
-    description: "How H1 AI Advertising collects, uses and protects information, including data handled by your AI Treatment Coordinator.",
+    description: "How H1 AI Advertising collects, uses and protects information, including data handled by your AI Community Concierge.",
     isPartOf: {
       "@id": "https://h1aiadvertising.com/#website",
     },

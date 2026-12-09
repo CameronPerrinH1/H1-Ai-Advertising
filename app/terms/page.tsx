@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   path: "/terms",
   title: "Terms & Conditions — H1 AI Advertising",
   description:
-    "The terms and conditions for the H1 AI Advertising website and services, including fees, data protection and the AI Treatment Coordinator.",
+    "The terms and conditions for the H1 AI Advertising website and services, including fees, data protection and the AI Community Concierge.",
 });
 
 export default function Page() {

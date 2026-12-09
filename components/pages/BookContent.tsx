@@ -68,7 +68,7 @@ export function BookContent() {
             </span>
           </h1>
           <p style={{ margin: "0", fontSize: "clamp(17px, 0.5vw + 15px, 19px)", lineHeight: "1.6", color: "#a79fbf", maxWidth: "52ch" }}>
-            Pick a time that works for you. We’ll talk through your current Meta ads, your website and your booking flow.
+            Pick a time that works for you. We’ll talk through your current Google and Meta ads, your website and how families book tours.
           </p>
         </div>
       </section>
@@ -132,19 +132,19 @@ export function BookContent() {
                   <span aria-hidden="true" style={{ color: "#5330f9", fontWeight: "600" }}>
                     ✓
                   </span>
-                  <span>What your Meta ads produce today</span>
+                  <span>What your ads produce today</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "17px", lineHeight: "1.55", color: "#423c54" }}>
                   <span aria-hidden="true" style={{ color: "#5330f9", fontWeight: "600" }}>
                     ✓
                   </span>
-                  <span>Where leads drop off between the click and a booking</span>
+                  <span>Where families drop off between the click and a tour</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "17px", lineHeight: "1.55", color: "#423c54" }}>
                   <span aria-hidden="true" style={{ color: "#5330f9", fontWeight: "600" }}>
                     ✓
                   </span>
-                  <span>How an AI Treatment Coordinator would fit your booking system</span>
+                  <span>How an AI Community Concierge would fit your CRM or tour calendar</span>
                 </li>
                 <li style={{ display: "flex", gap: "12px", fontSize: "17px", lineHeight: "1.55", color: "#423c54" }}>
                   <span aria-hidden="true" style={{ color: "#5330f9", fontWeight: "600" }}>

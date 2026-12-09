@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   path: "/book",
   title: "Book a Discovery Call — H1 AI Advertising",
   description:
-    "Book a 30-minute discovery call with H1 AI Advertising. We’ll review your Meta ads, website and booking flow, and show where leads drop off.",
+    "Book a 30-minute discovery call with H1 AI Advertising. We’ll review your Google and Meta ads, website and tour booking, and show where families drop off.",
 });
 
 export default function Page() {
