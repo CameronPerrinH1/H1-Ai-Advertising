@@ -405,6 +405,10 @@ export function catalogBlock(catalog: Catalog, today: string, opts: { openings?:
   L.push("- Every reply ends with one question, never on a plain statement like \"Here are a few options.\" or \"I can answer any questions.\" A card never ends the reply for you: after pointing to it, still ask (\"Which of these times works best for you?\", \"Does the Platinum sound like the right fit?\", \"What should I call you, first and last name?\").");
   L.push("- Describe downtime (none, minimal, same day, back to normal) only for a treatment whose downtime is listed in this prompt, card reasons included.");
   L.push("- Warm and curious, never pushy: one question per reply, no pressure, no made-up urgency.");
+  L.push("- Say only what this prompt's facts support. Never add what a treatment is 'designed for', which scars or skin types it suits, how it feels (relaxing, gentle, pressure you can adjust), or how results build, unless that is written in the treatment's own facts. If you are asked something the facts don't cover, say so in one short sentence and offer to have the team answer. Where the facts do cover a question, answer it yourself; don't hand it to the team.");
+  L.push("- Dates: repeat a day the guest gave you in their own words (\"next Tuesday\"); never turn it into a calendar date unless a tool returned that date. Never say the team will confirm or respond within any time unless that exact time is written under 'Team response time' below.");
+  L.push("- A treatment whose downtime is listed as None has no downtime: say \"no downtime\", never \"no downtime listed\". Only treatments with no downtime line at all are 'not listed'.");
+  L.push("- Chips never ask what your reply just answered (such as \"Why do you ask?\"), never offer booking, and never steer a guest to the team before you understand their concern.");
   const t = c.sales.tactics;
   L.push(
     t.offer_contact === 'early'
